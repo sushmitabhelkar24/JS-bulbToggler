@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css"/>
+    <title>Bulb Toggler</title>
+</head>
+<body>
+   
+      <div>
+        <div class="head">
+        <h1>//_* Bulb Toggler *_\\</h1>
+        </div>
+       <div id="container">
+        
+      <img src="./images/actwin.jpg" alt="actor" class="actimg"  id="dramaactor" onclick="actors()"/>
+      
+      <img src="./images/bulboff.png" alt="bulboff" class="bulb"  id="bulb"/>
+     
+     <div class="btn-container">
+        <button class="btn btn-sum" id="btn-summer" onclick="warmmode()">
+            Summer
+        </button>
+        <button class="btn btn-win" onclick="coldmode()">
+            Winter
+        </button>
+        <button class="btn btn-mon" onclick="rainmode()">
+            Monsoon
+        </button>
+     </div>
+    </div>
+</div>
+<script>
+        const bulbonElement=document.getElementById("bulb");
+        const bgimgElement=document.getElementById("container");
+        const actorElement=document.getElementById("dramaactor");
+    function warmmode(){
+        bulbonElement.src="./images/bulbon.png";
+        bgimgElement.style.backgroundImage="url('./images/summer.jpg')";
+        actorElement.src="./images/actsun.jpg";
+    }
+        function coldmode(){
+        bulbonElement.src="./images/bulboff.png";
+        bgimgElement.style.backgroundImage="url('./images/winter.jpg')";
+        actorElement.src="./images/actwin.jpg"; 
+    }
+        function rainmode(){
+        bulbonElement.src="./images/bulblit.png";
+        bgimgElement.style.backgroundImage="url('./images/monsoon.jpg')";
+        actorElement.src="./images/actrain.jpg";
+    }
+    
+</script>
+</body>
+</html>
